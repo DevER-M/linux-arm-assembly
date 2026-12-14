@@ -1,0 +1,3 @@
+#!/bin/bash
+e=$1
+cat $e | perl format.pl > tmp.s && mv tmp.s $e
